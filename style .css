@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f0eb;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Brown titles */
+.brown-title {
+  color: #5c3a21;  /* rich brown */
+  margin: 0.5rem 0;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 8px;
+  margin: 20px auto;
+  background: #5c3a21;  /* brown border effect */
+  padding: 8px;
+  border-radius: 12px;
+}
+
+.cell {
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.2s;
+  color: #2c2c2c;
+}
+
+.cell:hover {
+  background: #f0e6dc;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  background: #d9c6b0;  /* light brown default */
+  color: #3b2a1a;
+  transition: 0.2s;
+  margin-top: 10px;
+}
+
+/* Nero (black) when clicked */
+button:active {
+  background: #1a1a1a;  /* Nero black */
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.02);
+}
+
+#status {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
